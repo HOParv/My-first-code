@@ -20,7 +20,7 @@ while True:
     if opción == "5":
         print("adiós")
         break
-    if opción in ["1", "2", "3", "4", "5"]:
+    if opción in ["1", "2", "3", "4"]:
         num1 = float(input("ingrese el primer número"))
         num2 = float(input("ingrese el segundo número"))
 
