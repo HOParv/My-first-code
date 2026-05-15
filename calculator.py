@@ -7,26 +7,31 @@ def multiplicar(a, b):
 def resta(a, b):
     return a - b
 while True:
-    print ("introduzca la operación deseado")
-    print ("1=suma4")
+    print ("\033[31mCALCULADORA BY XERO\033[0m")
+    print ("\033[32m introduzca la operación deseado")
+    print ("1=sumar")
     print ("2=restar")
     print ("3=multiplicar")
     print ("4=dividir")
-    print ("5=salir")
+    print ("5=salir\033[0m")
 
-    opción = input("elige una opción")
+    opción = input("elija una opción")
 
-    if opción == "3":
+    if opción == "5":
         print("adiós")
         break
-    if opción in ["1", "2"]:
-        num1 = float(input("ingrese el primer numero"))
-        num2 = float(input("ingrese el segundo numero"))
+    if opción in ["1", "2", "3", "4", "5"]:
+        num1 = float(input("ingrese el primer número"))
+        num2 = float(input("ingrese el segundo número"))
 
         if opción == "1":
             print(f"Resultado de la suma {sumar(num1, num2)}")
         elif opción == "2":
             print(f"Resultado de la resta {resta(num1, num2)}")
+        elif opción == "3":
+            print(f"Resultado de la multiplicacion {multiplicar(num1, num2)}")
+        elif opción =="4":
+            print(f"Resultado de la division {dividir(num1, num2)}")
     else:
         print("ingrese no valido")
 # CODED BY XERO        
